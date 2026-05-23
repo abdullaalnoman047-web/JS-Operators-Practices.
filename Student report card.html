@@ -1,0 +1,39 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student report card</title>
+  </head>
+  <body>
+
+    <script>
+    let studentName = "John Doe";
+    let Bangla = 72;
+    let English = 65;
+    let math = 88;
+    let Sciense = 55;
+    let Ict = 90;
+    let eachSubjectMarks = [Bangla, English, math, Sciense, Ict];
+     let totalMarks = Bangla + English + math + Sciense + Ict;
+    let averageMarks = totalMarks / eachSubjectMarks.length;
+
+    let grade = averageMarks >= 90 ? 'A+' :
+                averageMarks >= 80 ? 'A' :
+                averageMarks >= 70 ? 'B' :
+                averageMarks >= 60 ? 'C' :
+                averageMarks >= 50 ? 'D' : 'F';
+
+    console.log(`Student Name: ${studentName}`);
+    console.log(`Total Marks: ${totalMarks}`);
+  console.log(`Average Grade: ${grade}`);
+  console.log(`Average Marks: ${averageMarks}`);  
+  console.log(`Bangla Grade: ${eachSubjectMarks[0] >= 90 ? 'A+' : eachSubjectMarks[0] >= 80 ? 'A' : eachSubjectMarks[0] >= 70 ? 'B' : eachSubjectMarks[0] >= 60 ? 'C' : eachSubjectMarks[0] >= 50 ? 'D' : 'F'}`);
+  console.log(`English Grade: ${eachSubjectMarks[1] >= 90 ? 'A+' : eachSubjectMarks[1] >= 80 ? 'A' : eachSubjectMarks[1] >= 70 ? 'B' : eachSubjectMarks[1] >= 60 ? 'C' : eachSubjectMarks[1] >= 50 ? 'D' : 'F'}`);
+  console.log(`Math Grade: ${eachSubjectMarks[2] >= 90 ? 'A+' : eachSubjectMarks[2] >= 80 ? 'A' : eachSubjectMarks[2] >= 70 ? 'B' : eachSubjectMarks[2] >= 60 ? 'C' : eachSubjectMarks[2] >= 50 ? 'D' : 'F'}`);
+  console.log(`Science Grade: ${eachSubjectMarks[3] >= 90 ? '  A+' : eachSubjectMarks[3] >= 80 ? 'A' : eachSubjectMarks[3] >= 70 ? 'B' : eachSubjectMarks[3] >= 60 ? 'C' : eachSubjectMarks[3] >= 50 ? 'D' : 'F'}`);
+  console.log(`ICT Grade: ${eachSubjectMarks[4] >= 90 ? 'A+' : eachSubjectMarks[4] >= 80 ? 'A' : eachSubjectMarks[4] >= 70 ? 'B' : eachSubjectMarks[4] >= 60 ? 'C' : eachSubjectMarks[4] >= 50 ? 'D' : 'F'}`);
+
+    </script>
+  </body>
+  </html>

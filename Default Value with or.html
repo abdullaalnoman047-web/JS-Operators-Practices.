@@ -1,0 +1,20 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Default Value with ||</title>
+  </head>
+  <body>
+    <script>
+function getUserName(name) {
+    return name || "Guest";
+}
+console.log(getUserName("Alice"));  // Output: "Alice"
+console.log(getUserName(""));       // Output: "Guest"
+console.log(getUserName(null));     // Output: "Guest"
+
+    </Script>
+    
+  </body>
+  </html>
